@@ -5,7 +5,7 @@ const NEWS=[
 ];
 const DAYS={
  WED:[["10:30–11:20","Morning","SHiN","morning"],["16:00–17:20","Kids","SHiN","kids-wed"],["17:30–18:50","K-POP Girls","Yuzuki","kpop-girls"],["19:00–20:20","HipHop/R&B","moeca","hiphop-rnb"],["20:30–21:20","Basic","SHiN","basic"]],
- THU:[["16:00–16:50","Child","SHiN","child"],["17:00–18:20","Kids","Yuuki","kids-thu"],["18:30–19:50","Girls","Urara"],["20:00–21:20","Jazz","hana ito"]],
+ THU:[["16:00–16:50","Child","SHiN","child"],["17:00–18:20","Kids","Yuuki","kids-thu"],["18:30–19:50","Girls","Urara","girls"],["20:00–21:20","Jazz","hana ito","jazz"]],
  FRI:[["18:30–19:50","HipHop Freestyle","hina okuyama","hiphop-freestyle"],["20:00–21:20","Master","講師変動制","master"]],
  SUN:[["時間変動","Training","SHiN","training"]]};
 const CARDS=[
